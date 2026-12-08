@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these Google Earth Engine scripts in your research, please cite this repository."
+title: "Marinalá Google Earth Engine Analysis"
+type: software
+authors:
+
+family-names: Plekhov
+given-names: Daniel
+affiliation: "Leiden University, Leiden, The Netherlands"
+orcid: "https://orcid.org/0000-0002-4594-7180"
+
+family-names: Roche Recinos
+given-names: Alejandra
+affiliation: "Leiden University, Leiden, The Netherlands"
+orcid: "https://orcid.org/0000-0002-9147-2809"
+
+family-names: Matsumoto
+given-names: Mallory
+affiliation: "The University of Texas at Austin, Texas, USA"
+orcid: "https://orcid.org/0000-0003-3213-8760"
+
+family-names: Weitzel
+given-names: Elic M.
+affiliation: "Smithsonian National Museum of Natural History, Washington, DC, USA"
+orcid: "https://orcid.org/0000-0001-5214-8451"
+
+family-names: "Díez García de Polavieja"
+given-names: Irene
+affiliation: "Leiden University, Leiden, The Netherlands"
+
+family-names: Sánchez
+given-names: Mariana
+affiliation: "Universidad del Valle de Guatemala, Guatemala"
