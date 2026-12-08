@@ -58,14 +58,14 @@ s2 = s2.map(maskClouds);
 // ======================================================
 // 4. INDEX FUNCTIONS
 // ======================================================
-// --- NDMI ---
-function addNDMI(img) {
+// --- Red-Edge NDVI ---
+function addRedEdgeNDVI(img) {
   return img.addBands(
-    img.normalizedDifference(['B8A', 'B11']).rename('INDEX')
+    img.normalizedDifference(['B8A', 'B5']).rename('INDEX')
   );
 }
 
-var indexed = s2.map(addNDMI);
+var indexed = s2.map(addRedEdgeNDVI);
 
 print('Indexed sample:', indexed.first());
 
